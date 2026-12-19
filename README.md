@@ -13,11 +13,16 @@
 | SWAT 4 본편 | 1.1 |
 | The Stetchkov Syndicate 확장팩 | 1.0 |
 
-## 0.8.3 주요 변경 사항
+## 0.8.4 주요 변경 사항
+
+- 푸드 월의 히메네스 표기와 노스사이드 상호를 바로잡고, 민간인 자막과 무전의 이송·후송 표현을 다듬었습니다.
+- 협동 대원 상태 색상을 맞췄습니다. 확장팩 협동 모드의 인원 안내를 최대 10명으로 정정했습니다.
+- 본편과 확장팩의 문구 23개를 교정하고 Antigravity CLI로 검토했습니다. 두 게임의 메인 메뉴에 `한글패치 0.8.4`가 표시됩니다.
+
+## 0.8.3에서 이어지는 변경 사항
 
 - 본편과 확장팩의 브리핑·목표·장비·무전에서 번역 105개 항목을 교정하거나 보완했습니다.
 - 노스사이드 인물명, 에이-밤과 페어팩스 작전명, 코브라 전기충격기 명칭을 통일했습니다. GB53 장비 설명에 들어가 있던 베레타 M9 문구와 본편 헬멧의 미번역·누락을 수정했습니다.
-- Antigravity CLI의 문구 검토와 파일 대조를 거쳤습니다. 두 게임의 메인 메뉴에 `한글패치 0.8.3`이 표시됩니다.
 
 ![0.8.2와 0.8.3의 주요 문구 비교](./assets/v0.8.3/translation-comparison.png)
 
@@ -48,7 +53,7 @@ Pretendard 글꼴과 1920×1080 UI 비율 보정, 로딩 이미지 개선도 포
 
 기본 설치 경로는 `C:\Program Files\GOG Galaxy\Games\SWAT 4`입니다.
 
-처음 설치하거나 0.8.1 이하를 사용 중이라면 **0.8.3 한글패치**(`SWAT4-GOG-Korean-Patch-0.8.3.zip`)를 받습니다. 0.8.2를 사용 중이라면 **0.8.2 → 0.8.3 업데이트**(`SWAT4-GOG-Korean-Patch-0.8.2-to-0.8.3.zip`)를 받습니다. 해상도나 주사율을 지정하려면 [0.8.2 화면 프로필](https://github.com/DZCH01/swat4-gog-korean-patch-releases/releases/download/v0.8.2/SWAT4-GOG-Display-Profiles-0.8.2.zip)을 적용합니다.
+처음 설치하거나 0.8.2 이하를 사용 중이라면 **0.8.4 한글패치**(`SWAT4-GOG-Korean-Patch-0.8.4.zip`)를 받습니다. 0.8.3을 사용 중이라면 **0.8.3 → 0.8.4 업데이트**(`SWAT4-GOG-Korean-Patch-0.8.3-to-0.8.4.zip`)를 받습니다. 해상도나 주사율을 지정하려면 [0.8.2 화면 프로필](https://github.com/DZCH01/swat4-gog-korean-patch-releases/releases/download/v0.8.2/SWAT4-GOG-Display-Profiles-0.8.2.zip)을 적용합니다.
 
 세이브와 키 배정은 유지됩니다. 업데이트 ZIP은 기존 `Swat4.ini`와 `Swat4X.ini`를 보존하며, 전체 패치와 화면 프로필은 두 파일을 교체합니다. 기본 해상도는 1920×1080 60Hz(`UseVSync=True`)입니다.
 
